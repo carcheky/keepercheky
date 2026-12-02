@@ -164,7 +164,7 @@ MIT License - Ver [LICENSE](LICENSE) para detalles
 ## 🙏 Agradecimientos
 
 - **[Janitorr](https://github.com/Schaka/janitorr)** - Proyecto original que inspiró esta reescritura
-- **[Maintainerr](https://github.com/jorenn92/Maintainerr)** - Referencia para UI/UX y features avanzadas
+- **[Maintainerr](https://github.com/Maintainerr/Maintainerr)** - Referencia para UI/UX y features avanzadas
 - Proyectos *arr (Radarr, Sonarr, etc.)
 - Comunidades de Jellyfin y Emby
 
